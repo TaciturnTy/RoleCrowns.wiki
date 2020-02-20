@@ -12,3 +12,9 @@ Useful Links:
 - Get group member roles: https://esoapi.uesp.net/100023/data/g/e/t/GetGroupMemberRoles.html
 - Get player roles: https://esoapi.uesp.net/100016/src/ingame/lfg/preferredroles.lua.html#27
 - Get position of a player: https://esoui.com/forums/showthread.php?p=34505
+
+Other Information:
+- Indexing in Lua starts at 1
+- The game prevents group member roles from being fetched during battlegrounds matches.
+- Default in-game crowns can be disabled: Settings > Nameplates > Indicators > Group Members
+- Currently 3d UI elements cannot be drawn during trials or dungeons.
