@@ -1,0 +1,22 @@
+-- Ui Scene notes: https://www.esoui.com/forums/showthread.php?t=5002
+-- LUA array indexing starts at 1
+-- Event Registering tut: https://wiki.esoui.com/Events#Event_Filtering
+-- Mod To Do and Features
+-- Draw map pin over each player in group, based on role, get world position
+-- on leader swap, icon is lost
+-- player activated called once when player loads in, not on group change
+-- icon size slider, saved as var, can change for each role
+-- Toggle showing different role icons
+-- pulses option
+-- only show during dungeon/trial option?
+-- LibAddonMenu notes: https://github.com/sirinsidiator/ESO-LibAddonMenu/blob/master/LibAddonMenu-2.0/exampleoptions.lua
+-- https://us.v-cdn.net/5020507/uploads/FileUpload/ba/8c30226aecb8e0f66948734f713b82.txt
+-- https://www.esoui.com/downloads/info1664-Lib3D.html
+-- get group num https://www.esoui.com/forums/showthread.php?t=2287
+-- functions list https://esoapi.uesp.net/100023/functions.html
+-- group size https://esoapi.uesp.net/100023/data/g/e/t/GetGroupSize.html
+-- group function examples: https://esoapi.uesp.net/100023/src/ingame/group/zo_grouplist_manager.lua.html#83
+-- group memeber roles https://esoapi.uesp.net/100023/data/g/e/t/GetGroupMemberRoles.html
+-- get player roles: https://esoapi.uesp.net/100016/src/ingame/lfg/preferredroles.lua.html#27
+-- Format: SetFloatingMarkerInfo(markerType [MapDisplayPinType], size [float], primaryTexturePath [string], secondaryTexturePath [string], primaryPulses [bool], secondaryPulses [bool])
+-- Get position of a player: https://esoui.com/forums/showthread.php?p=34505
